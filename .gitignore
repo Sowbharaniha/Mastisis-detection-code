@@ -1,0 +1,17 @@
+# Machine Learning Models and Scalers
+*.h5
+*.pkl
+
+# Raw Datasets and Logging CSVs
+*.csv
+image data/
+data/
+
+# Python Environment
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Streamlit config (if you ever use secrets)
+.streamlit/
